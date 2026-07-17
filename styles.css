@@ -131,6 +131,10 @@ button {
 [data-animate=fade-in] {
   transform: scale(0.97);
 }
+[data-animate=fade] {
+  transform: none;
+  transition: opacity 1.4s ease;
+}
 [data-animate].visible {
   opacity: 1;
   transform: translateY(0) translateX(0) scale(1);
@@ -1856,23 +1860,3 @@ button {
   line-height: 1.8;
 }
 
-/* ---------- WhatsApp flutuante ---------- */
-
-.whats-float {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  z-index: 900;
-  width: 58px;
-  height: 58px;
-  display: grid;
-  place-items: center;
-  background: var(--whatsapp);
-  color: var(--branco);
-  border-radius: 50%;
-  box-shadow: 0 12px 35px -10px rgba(37, 211, 102, 0.6);
-  transition: transform 0.35s var(--ease);
-}
-.whats-float:hover {
-  transform: scale(1.08);
-}
